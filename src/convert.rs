@@ -411,6 +411,9 @@ pub(crate) fn ffi_to_storage_class(ffi_type: ffi::SpvStorageClass) -> ReflectSto
         ffi::SpvStorageClass__SpvStorageClassAtomicCounter => ReflectStorageClass::AtomicCounter,
         ffi::SpvStorageClass__SpvStorageClassImage => ReflectStorageClass::Image,
         ffi::SpvStorageClass__SpvStorageClassStorageBuffer => ReflectStorageClass::StorageBuffer,
+        ffi::SpvStorageClass__SpvStorageClassPhysicalStorageBuffer => {
+            ReflectStorageClass::PhysicalStorageBuffer
+        }
         ffi::SpvStorageClass__SpvStorageClassMax => ReflectStorageClass::Undefined,
         _ => {
             println!("value is {}", ffi_type);
